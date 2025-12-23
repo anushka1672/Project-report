@@ -1,0 +1,36 @@
+/* .carousel-container {
+    display: flex;
+    overflow: hidden;
+  }
+  
+  .carousel-item {
+    flex: 0 0 20%;
+    padding: 10px;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+  }
+  
+  /* Animation classes for react-transition-group */
+  /* .slide-enter {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  
+  .slide-enter-active {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  
+  .slide-exit {
+    opacity: 1;
+    transform: translateX(0);
+  } */
+  
+  /* .slide-exit-active {
+    opacity: 0;
+    transform: translateX(-100%);
+  }  */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
